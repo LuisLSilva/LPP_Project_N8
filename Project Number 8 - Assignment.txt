@@ -1,0 +1,29 @@
+
+
+English:
+
+Based on the class CaixaGenerica from the OOP(6) slides, develop a small project according to the following requirements:
+
+Create the class CaixaGenerica
+Create a collection of type ArrayList to store integer numbers
+Insert elements into the collection
+List the elements using a "for each" loop and, alternatively, using an iterator
+Create a collection of type ArrayList to store elements of type CaixaGenerica
+Insert elements into the collection
+List the elements using a "for each" loop and, alternatively, using an iterator
+Reproduce the functionality of the CaixaGenerica class but using the Caixa class presented in the slides.
+
+
+
+Português:
+
+Com base na classe CaixaGenerica dos slides POO(6), desenvolver um pequeno projeto conforme os requisitos seguintes:
+
+Criar a classe CaixaGenerica
+Criar uma coleção do tipo ArrayList para guardar números inteiros
+Inserir elementos na coleção
+Listar os elementos, usando o ciclo "for each" e, em alternativa, usando um iterador
+Criar uma coleção do tipo ArrayList para guardar elementos do tipo CaixaGenerica
+Inserir elementos na coleção
+Listar os elementos, usando o ciclo "for each" e, em alternativa, usando um iterador
+Reproduzir o funcionamento da classe CaixaGenerica mas usando a classe Caixa apresentada nos slides
